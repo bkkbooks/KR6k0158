@@ -1,0 +1,460 @@
+canonical_identifier: bkk:krp/KR6k0158/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0158/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 四分律刪補隨機羯磨疏濟緣記
+  identifiers:
+    krp: KR6k0158
+    cbeta: X41n0728
+    cbeta_old_id: X41n0728
+    authorityid: CA0002802
+    json_key: X0728
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X41/X41n0728.xml
+    old_id: X41n0728
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0158_000-X.yaml, hash: 'sha256:7b16a818cbb9f5213a853407e440d87ddc52f1bf71e8912ed01851b3d49a3bd4'}
+  - {seq: 2, filename: KR6k0158_002-X.yaml, hash: 'sha256:0950336d8ae119c26f1869f5d7e66dbfd2b6dc0363b22f3bea661c9c86a993d0'}
+  - {seq: 3, filename: KR6k0158_003-X.yaml, hash: 'sha256:41e99cc4b50dc4c4721b0f4efd796c8db1ef6a3b348552256749ccb6af0b329e'}
+  - {seq: 4, filename: KR6k0158_004-X.yaml, hash: 'sha256:e2f755688887985b2628595b8d61315ad291fcaf85e33177df4d361b29b3e997'}
+  - {seq: 5, filename: KR6k0158_005-X.yaml, hash: 'sha256:9d5d01fec395eeab6556a75109a8308ce5a07f1347007aad4f7ba66dfe18859b'}
+  - {seq: 6, filename: KR6k0158_006-X.yaml, hash: 'sha256:fceb150ca9f6e04a071ced99cfdb74106e227dba70ef819f34fa51b6360389ec'}
+  - {seq: 7, filename: KR6k0158_007-X.yaml, hash: 'sha256:2efa9d67325a3823e8400f4c00aa7dc8ed59223d2ac56efc6537016dd4c8f27f'}
+  - {seq: 8, filename: KR6k0158_008-X.yaml, hash: 'sha256:dc29a75b8ab2dd3c35d7099bd75606422dd883993957e207a35df0110e4aec9b'}
+  - {seq: 9, filename: KR6k0158_009-X.yaml, hash: 'sha256:eb5841892c5088d7f61698a3eb3e5ecf65fc417b6f401c3d64278b63874c753f'}
+  - {seq: 10, filename: KR6k0158_010-X.yaml, hash: 'sha256:fb487899ff4e224d2dce6060a791ba903507943fb4c27b819c8d7385fd446fe9'}
+  - {seq: 11, filename: KR6k0158_011-X.yaml, hash: 'sha256:b3698e19901bcd23b0ab2c224d5288c6a2ba21015c4df8be8c17d934c0eebfdb'}
+  - {seq: 12, filename: KR6k0158_012-X.yaml, hash: 'sha256:ed0f510e570a89f0f358802be46210a5dfeccfbc74af8d7b26560192d79aeb8e'}
+  - {seq: 13, filename: KR6k0158_013-X.yaml, hash: 'sha256:eae6575a86964850e8f0d6cafd03f7ef29dc1dd50471de24c32c8a241384e9a5'}
+  - {seq: 14, filename: KR6k0158_014-X.yaml, hash: 'sha256:fc5ffb6b8c3d59b59bc617fde3ec959a58d9e113eb4c18422af10d3afa297eb7'}
+  - {seq: 15, filename: KR6k0158_015-X.yaml, hash: 'sha256:264e914219ac673bcbd99fdc8cbf1a9f92b4d01ca2e152bc21c2d965148fe013'}
+  - {seq: 16, filename: KR6k0158_016-X.yaml, hash: 'sha256:bb7ac4bf0ced171d3868a2c8b59e5e23c7b17b564d4b77f9307d3a4b2499803e'}
+  - {seq: 17, filename: KR6k0158_017-X.yaml, hash: 'sha256:a42d44ded8806a67fba3f3b86ca7979b8f7a6ae6e42113ec3026d388e733c1a9'}
+  - {seq: 18, filename: KR6k0158_018-X.yaml, hash: 'sha256:242f0c71498a2ab39d45267e78734d36840e90dbc5387883d0a8ef679263cdae'}
+  - {seq: 19, filename: KR6k0158_019-X.yaml, hash: 'sha256:5dc7887aeac3da732cf8ada668e2d106db8d54497128e5d0532c3da9e7ea91d5'}
+  - {seq: 20, filename: KR6k0158_020-X.yaml, hash: 'sha256:103723a8f4bb6304f4e8e53b5bfddbeb4ea231df30c0f17503d262db206b7a6b'}
+  - {seq: 21, filename: KR6k0158_021-X.yaml, hash: 'sha256:6df2ae09a670a08ad7acf4633e3a449c1550bb05335275f28e4452082a6ba848'}
+  - {seq: 22, filename: KR6k0158_022-X.yaml, hash: 'sha256:3987d011e06ab5a6ba6e1383ab9ede16e9c9e6aadccc4ea1bbb24f34df713537'}
+  - {seq: 23, filename: KR6k0158_023-X.yaml, hash: 'sha256:b0a9130e9b778c73c2df1a777ec2af1e70d90656bd19cb1f83b2d53f25a1fd13'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0158_000-X.markers.yaml, hash: 'sha256:4ae18333ca9c820a233dfc0a6907f895799dd607a2dbc3be5cf7ffc9c5e42ce4'}
+  - {seq: 2, role: markers, filename: assets/KR6k0158_002-X.markers.yaml, hash: 'sha256:7f63a05822f40b35300c1a03261dd11f0415fca07b14b2826453dfaa0818b3d0'}
+  - {seq: 3, role: markers, filename: assets/KR6k0158_003-X.markers.yaml, hash: 'sha256:ccfd2e16958a7aa8be6e2cd355169e23c7ee9f7cb4ba69c5017dd19f5d8773fd'}
+  - {seq: 4, role: markers, filename: assets/KR6k0158_004-X.markers.yaml, hash: 'sha256:798a6271290aea69e5d8a8cd136ddbf5f227d9680ec33a182baeca9806c3155a'}
+  - {seq: 5, role: markers, filename: assets/KR6k0158_005-X.markers.yaml, hash: 'sha256:fb9cf2f23b518abc1048e3485f957958ba3afe7d7e713f6faf14d2eec45a9cb6'}
+  - {seq: 6, role: markers, filename: assets/KR6k0158_006-X.markers.yaml, hash: 'sha256:830192a2fc4c404f21b7cc82311dcb1347483cae5c2fe517f65535d266f94307'}
+  - {seq: 7, role: markers, filename: assets/KR6k0158_007-X.markers.yaml, hash: 'sha256:a3649a76027e73ef5128c4aa36fe87fce49a9f646eac0ad2ded91a75fce7ac9a'}
+  - {seq: 8, role: markers, filename: assets/KR6k0158_008-X.markers.yaml, hash: 'sha256:fa16a429d1ee7e5d22cd42012086490d5dc6d322c6124718817929d1f5169050'}
+  - {seq: 9, role: markers, filename: assets/KR6k0158_009-X.markers.yaml, hash: 'sha256:6cba490eca16ebefd33e5c1d19733bf78787b035a368e40f2ccd2489e210cb9f'}
+  - {seq: 10, role: markers, filename: assets/KR6k0158_010-X.markers.yaml, hash: 'sha256:47a4923265b8a75e129467016d80b0e48dbc47dfa8e1505323183b68969daf02'}
+  - {seq: 11, role: markers, filename: assets/KR6k0158_011-X.markers.yaml, hash: 'sha256:fe3e2069cc57b52ea76ab8120ca9666f2a120b44642361ba4587493b28c3474e'}
+  - {seq: 12, role: markers, filename: assets/KR6k0158_012-X.markers.yaml, hash: 'sha256:d40bbd547dcd5a3efc2646754f84a0ac90973b0a0f8a7466645547ceabd9b729'}
+  - {seq: 13, role: markers, filename: assets/KR6k0158_013-X.markers.yaml, hash: 'sha256:65fd133f9b763131e9e83a6fbb6c63265bb38f63b212a82ad0b41bdb648a478f'}
+  - {seq: 14, role: markers, filename: assets/KR6k0158_014-X.markers.yaml, hash: 'sha256:eb9399560923e8b449ae24d7377bda0876fba65d7b9e054725e90b179495c639'}
+  - {seq: 15, role: markers, filename: assets/KR6k0158_015-X.markers.yaml, hash: 'sha256:edf07e79241de1728a6e5a11298d8bf94e6c5150d4db1c0f4903df7d761c53ac'}
+  - {seq: 16, role: markers, filename: assets/KR6k0158_016-X.markers.yaml, hash: 'sha256:46cdf26b92e2cb0ac02853a6df20509fb6b2dcbd2ed94e74427edf6b6474cd84'}
+  - {seq: 17, role: markers, filename: assets/KR6k0158_017-X.markers.yaml, hash: 'sha256:40e2252a9657a72cb1ddb5c726191d6ba99aaf33a74e4ef0ba313f05daacc65a'}
+  - {seq: 18, role: markers, filename: assets/KR6k0158_018-X.markers.yaml, hash: 'sha256:531d6ce6b8d461b85bfd1343f3a44f8e3153f303225d91a854ec4d37d37e0f36'}
+  - {seq: 19, role: markers, filename: assets/KR6k0158_019-X.markers.yaml, hash: 'sha256:7e84ffff175bb5b388f8a2b33bf40b1577ebfb905b0a63dbc58724349c8f98d2'}
+  - {seq: 20, role: markers, filename: assets/KR6k0158_020-X.markers.yaml, hash: 'sha256:6437c7d2b112ca523fe7946932da3261fdc9158ee5ba1a09013bfddb0b5b14c8'}
+  - {seq: 21, role: markers, filename: assets/KR6k0158_021-X.markers.yaml, hash: 'sha256:77ecbd8e9c6df9449da63fc4ee6133bc5a8799fba96c9e27306adbf6b3c9885d'}
+  - {seq: 22, role: markers, filename: assets/KR6k0158_022-X.markers.yaml, hash: 'sha256:6af1f65d3ef90b6655677305132e5f0370d644db979b70c3387a7c98743285cb'}
+  - {seq: 23, role: markers, filename: assets/KR6k0158_023-X.markers.yaml, hash: 'sha256:61895bcc935df9b1857e7ce8da8202cde6d954977349785f6d183922db80b762'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0158_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 728-A 新刻入註排科羯磨疏序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0158_X_000-mulu-2
+    span:
+    - front
+    - 881
+    - 881
+  label: No. 728-B 會刻羯磨疏記序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0158_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 14092
+  label: 四分律羯磨疏濟緣記一之一并序
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0158_X_1a-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0158_X_1a-mulu-2
+    span:
+    - body
+    - 291
+    - 291
+  label: 曇無德部四分律刪補隨機羯磨序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0158_X_1a-mulu-3
+    span:
+    - body
+    - 846
+    - 846
+  label: 條目
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0158_X_1a-mulu-4
+    span:
+    - body
+    - 1752
+    - 1752
+  label: 釋疏序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0158_X_1a-mulu-5
+    span:
+    - body
+    - 6479
+    - 6479
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0158_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 12965
+  label: 四分律刪補隨機羯磨疏濟緣記一之二
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0158_X_1c-juan-start
+    span:
+    - body
+    - 0
+    - 11975
+  label: 四分律刪補隨機羯磨疏濟緣記一之三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0158_X_1c-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 集法緣成篇第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0158_X_1d-juan-start
+    span:
+    - body
+    - 0
+    - 13647
+  label: 四分律刪補隨機羯磨疏濟緣記一之四
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0158_X_1e-juan-start
+    span:
+    - body
+    - 0
+    - 12142
+  label: 四分律刪補隨機羯磨疏濟緣記一之五
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0158_X_1f-juan-start
+    span:
+    - body
+    - 0
+    - 10179
+  label: 四分律刪補隨機羯磨疏濟緣記一之六
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0158_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 11311
+  label: 四分律刪補隨機羯磨疏濟緣記二之一
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0158_X_2a-mulu-1
+    span:
+    - body
+    - 597
+    - 597
+  label: 諸界結解篇第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0158_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 13667
+  label: 四分律刪補隨機羯磨疏濟緣記二之二
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0158_X_2c-juan-start
+    span:
+    - body
+    - 0
+    - 12544
+  label: 四分律刪補隨機羯磨疏濟緣記二之三
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6k0158_X_2d-juan-start
+    span:
+    - body
+    - 0
+    - 16594
+  label: 四分律刪補隨機羯磨疏濟緣記二之四
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6k0158_X_2d-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 諸戒受法篇第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6k0158_X_2e-juan-start
+    span:
+    - body
+    - 0
+    - 14947
+  label: 四分律刪補隨機羯磨疏濟緣記二之五
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6k0158_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 14334
+  label: 四分律刪補隨機羯磨疏濟緣記三之一
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6k0158_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 10625
+  label: 四分律刪補隨機羯磨疏濟緣記三之二
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6k0158_X_3c-juan-start
+    span:
+    - body
+    - 0
+    - 12415
+  label: 四分律刪補隨機羯磨疏濟緣記三之三
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6k0158_X_3d-juan-start
+    span:
+    - body
+    - 0
+    - 15362
+  label: 四分律刪補隨機羯磨疏濟緣記三之四
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6k0158_X_3e-juan-start
+    span:
+    - body
+    - 0
+    - 18344
+  label: 四分律刪補隨機羯磨疏濟緣記三之五
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6k0158_X_3f-juan-start
+    span:
+    - body
+    - 0
+    - 17749
+  label: 四分律刪補隨機羯磨疏濟緣記三之六
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6k0158_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 13375
+  label: 四分律刪補隨機羯磨疏濟緣記四之一
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6k0158_X_4a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 衣藥受淨篇第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6k0158_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 11525
+  label: 四分律刪補隨機羯磨疏濟緣記四之二
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6k0158_X_4b-mulu-1
+    span:
+    - body
+    - 5509
+    - 5509
+  label: 諸說戒法篇第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6k0158_X_4c-juan-start
+    span:
+    - body
+    - 0
+    - 13289
+  label: 四分律刪補隨機羯磨疏濟緣記四之三
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6k0158_X_4c-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 諸眾安居法篇第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6k0158_X_4d-juan-start
+    span:
+    - body
+    - 0
+    - 10436
+  label: 四分律刪補隨機羯磨疏濟緣記四之四
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6k0158_X_4d-mulu-1
+    span:
+    - body
+    - 4551
+    - 4551
+  label: 諸眾自恣法篇第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6k0158_X_4d-mulu-2
+    span:
+    - body
+    - 8044
+    - 8044
+  label: 諸分衣法篇第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6k0158_X_4e-juan-start
+    span:
+    - body
+    - 0
+    - 15887
+  label: 四分律刪補隨機羯磨疏濟緣記四之五
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6k0158_X_4e-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 懺六聚法篇第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6k0158_X_4e-mulu-2
+    span:
+    - body
+    - 14280
+    - 14280
+  label: 雜法住持篇第十
+  type: mulu
+  level: 1
+hash: sha256:d86d01d6d851e4c4e43f9bfa5edf5795445310e93a806e942f52b2c4055d5caa
