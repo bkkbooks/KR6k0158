@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0158/v1
 canonical_location: https://kanripo.org/bkk/KR6k0158/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 四分律刪補隨機羯磨疏濟緣記
   identifiers:
@@ -21,53 +21,53 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6k0158_000.yaml, hash: 'sha256:7b16a818cbb9f5213a853407e440d87ddc52f1bf71e8912ed01851b3d49a3bd4'}
-  - {seq: 2, filename: KR6k0158_002.yaml, hash: 'sha256:0950336d8ae119c26f1869f5d7e66dbfd2b6dc0363b22f3bea661c9c86a993d0'}
-  - {seq: 3, filename: KR6k0158_003.yaml, hash: 'sha256:41e99cc4b50dc4c4721b0f4efd796c8db1ef6a3b348552256749ccb6af0b329e'}
-  - {seq: 4, filename: KR6k0158_004.yaml, hash: 'sha256:e2f755688887985b2628595b8d61315ad291fcaf85e33177df4d361b29b3e997'}
-  - {seq: 5, filename: KR6k0158_005.yaml, hash: 'sha256:9d5d01fec395eeab6556a75109a8308ce5a07f1347007aad4f7ba66dfe18859b'}
-  - {seq: 6, filename: KR6k0158_006.yaml, hash: 'sha256:fceb150ca9f6e04a071ced99cfdb74106e227dba70ef819f34fa51b6360389ec'}
-  - {seq: 7, filename: KR6k0158_007.yaml, hash: 'sha256:2efa9d67325a3823e8400f4c00aa7dc8ed59223d2ac56efc6537016dd4c8f27f'}
-  - {seq: 8, filename: KR6k0158_008.yaml, hash: 'sha256:dc29a75b8ab2dd3c35d7099bd75606422dd883993957e207a35df0110e4aec9b'}
-  - {seq: 9, filename: KR6k0158_009.yaml, hash: 'sha256:eb5841892c5088d7f61698a3eb3e5ecf65fc417b6f401c3d64278b63874c753f'}
-  - {seq: 10, filename: KR6k0158_010.yaml, hash: 'sha256:fb487899ff4e224d2dce6060a791ba903507943fb4c27b819c8d7385fd446fe9'}
-  - {seq: 11, filename: KR6k0158_011.yaml, hash: 'sha256:b3698e19901bcd23b0ab2c224d5288c6a2ba21015c4df8be8c17d934c0eebfdb'}
-  - {seq: 12, filename: KR6k0158_012.yaml, hash: 'sha256:ed0f510e570a89f0f358802be46210a5dfeccfbc74af8d7b26560192d79aeb8e'}
-  - {seq: 13, filename: KR6k0158_013.yaml, hash: 'sha256:eae6575a86964850e8f0d6cafd03f7ef29dc1dd50471de24c32c8a241384e9a5'}
-  - {seq: 14, filename: KR6k0158_014.yaml, hash: 'sha256:fc5ffb6b8c3d59b59bc617fde3ec959a58d9e113eb4c18422af10d3afa297eb7'}
-  - {seq: 15, filename: KR6k0158_015.yaml, hash: 'sha256:264e914219ac673bcbd99fdc8cbf1a9f92b4d01ca2e152bc21c2d965148fe013'}
-  - {seq: 16, filename: KR6k0158_016.yaml, hash: 'sha256:bb7ac4bf0ced171d3868a2c8b59e5e23c7b17b564d4b77f9307d3a4b2499803e'}
-  - {seq: 17, filename: KR6k0158_017.yaml, hash: 'sha256:a42d44ded8806a67fba3f3b86ca7979b8f7a6ae6e42113ec3026d388e733c1a9'}
-  - {seq: 18, filename: KR6k0158_018.yaml, hash: 'sha256:242f0c71498a2ab39d45267e78734d36840e90dbc5387883d0a8ef679263cdae'}
-  - {seq: 19, filename: KR6k0158_019.yaml, hash: 'sha256:5dc7887aeac3da732cf8ada668e2d106db8d54497128e5d0532c3da9e7ea91d5'}
-  - {seq: 20, filename: KR6k0158_020.yaml, hash: 'sha256:103723a8f4bb6304f4e8e53b5bfddbeb4ea231df30c0f17503d262db206b7a6b'}
-  - {seq: 21, filename: KR6k0158_021.yaml, hash: 'sha256:6df2ae09a670a08ad7acf4633e3a449c1550bb05335275f28e4452082a6ba848'}
-  - {seq: 22, filename: KR6k0158_022.yaml, hash: 'sha256:3987d011e06ab5a6ba6e1383ab9ede16e9c9e6aadccc4ea1bbb24f34df713537'}
-  - {seq: 23, filename: KR6k0158_023.yaml, hash: 'sha256:b0a9130e9b778c73c2df1a777ec2af1e70d90656bd19cb1f83b2d53f25a1fd13'}
+  - {seq: 0, filename: KR6k0158_000.yaml, hash: 'sha256:7f8f3b6439df5a45e0bd92feac8e659da41e17abc2212d975c520ed314848bce'}
+  - {seq: 2, filename: KR6k0158_002.yaml, hash: 'sha256:37ea6210fbd9245e0e8e5fa46e8e25054ea15721974576481eb6ff1b1db3a631'}
+  - {seq: 3, filename: KR6k0158_003.yaml, hash: 'sha256:23a0a4e9e51d6aa49cd9f6b9f93c0775570da1a453736b323c08e44925c82b32'}
+  - {seq: 4, filename: KR6k0158_004.yaml, hash: 'sha256:12e6b5ee57a4e2dc0ad7f46e0a2020bf25cdcc2488b2470eba2a4466788d87e4'}
+  - {seq: 5, filename: KR6k0158_005.yaml, hash: 'sha256:236164be7bcd681b8d8281abe46d0e5fbb056a64086ed94d490eeb950f088027'}
+  - {seq: 6, filename: KR6k0158_006.yaml, hash: 'sha256:d2ce3c78a21c81cd738441f2caab557431e738975db3e3b2fcf79e05016d744a'}
+  - {seq: 7, filename: KR6k0158_007.yaml, hash: 'sha256:674e28302245561d358819b20a7914d04044089cfd024a6e17c599376de35c5b'}
+  - {seq: 8, filename: KR6k0158_008.yaml, hash: 'sha256:5ab657af4f5143d5570459acd96747a5e767871556e8790b5b09c7164d247a31'}
+  - {seq: 9, filename: KR6k0158_009.yaml, hash: 'sha256:28cd9e3e67a4d5d33b2b3c8e58a87cad214eb5cc307b2e025a948f5236420c55'}
+  - {seq: 10, filename: KR6k0158_010.yaml, hash: 'sha256:5a3deaa5b221da952a64f9d919a42c4acbf422446f5601c3746470b1291843b3'}
+  - {seq: 11, filename: KR6k0158_011.yaml, hash: 'sha256:df26654e474c49d4642a91e58602edd721c35344a38c2f7c426acf14d0e95ca7'}
+  - {seq: 12, filename: KR6k0158_012.yaml, hash: 'sha256:600025d8e47b4c244e4f2bae5708c69248b1213a70a14a413cd4aa0225406a2f'}
+  - {seq: 13, filename: KR6k0158_013.yaml, hash: 'sha256:3ae719a03da9a9ea534828c5ea0d543572f20e38ec4864895965eed79b45dcbb'}
+  - {seq: 14, filename: KR6k0158_014.yaml, hash: 'sha256:9d8d7233d07c961e55afb9f1e2c9df9855aad44933506747ee3b566fce283fb6'}
+  - {seq: 15, filename: KR6k0158_015.yaml, hash: 'sha256:9a7ed8d4662e318401e98984628795548ea76d415c7437db5e2a4df317e7d4ac'}
+  - {seq: 16, filename: KR6k0158_016.yaml, hash: 'sha256:dc51787f9edf8fbf4fdaba8b869f03c05b7e8693be05a8635ee84cc3ec2e561a'}
+  - {seq: 17, filename: KR6k0158_017.yaml, hash: 'sha256:713a15196d8a1650c5ab9871a1be92ff20f6da35f4368ca12c08faf7a6516232'}
+  - {seq: 18, filename: KR6k0158_018.yaml, hash: 'sha256:7377e50f06d0eda48cf5f4014592a43748aa6005749cf532ce48ebdd2f250495'}
+  - {seq: 19, filename: KR6k0158_019.yaml, hash: 'sha256:67d126da36832d0d5800c2f646146c11cc9b3833943f7d2614060b5ec95777e3'}
+  - {seq: 20, filename: KR6k0158_020.yaml, hash: 'sha256:0f8e6ea5be7984507a83052992966b0efd5c68aae2322ab01704787a078622ac'}
+  - {seq: 21, filename: KR6k0158_021.yaml, hash: 'sha256:3f71cb69c5eb07a1856e5383229bc6c28b4739ce00e2edfeb1f4e8a9bb9ba07e'}
+  - {seq: 22, filename: KR6k0158_022.yaml, hash: 'sha256:c55eb76967d2521566bf3a69c70ef406123d6c6c9887e35eacd3bf0448d5ab74'}
+  - {seq: 23, filename: KR6k0158_023.yaml, hash: 'sha256:fad785c81f9fa3a8d2be56be00793d09ccc062c32d608c0997f81c16c22cd090'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0158_000.markers.yaml, hash: 'sha256:8fd016467365244ca079237cd93a45b31a5c03595863fffe318279c3ec3d49ab'}
-  - {seq: 2, role: markers, filename: assets/KR6k0158_002.markers.yaml, hash: 'sha256:28c4de76c67dfba75cc66df5b76abca1d2b6015cb23f9616279ad5fc2a1f35af'}
-  - {seq: 3, role: markers, filename: assets/KR6k0158_003.markers.yaml, hash: 'sha256:029aaef1094d52b7fc237f7b46e49bac0b900b7eeb582246f6134177c337e014'}
-  - {seq: 4, role: markers, filename: assets/KR6k0158_004.markers.yaml, hash: 'sha256:4b28af29529deba8ac51881a47e152708065d9650693c7463394aabcf48dbf96'}
-  - {seq: 5, role: markers, filename: assets/KR6k0158_005.markers.yaml, hash: 'sha256:2df9f7230668470d55c811c250bcb247892ea81e30a5a9867427030de7fa531e'}
-  - {seq: 6, role: markers, filename: assets/KR6k0158_006.markers.yaml, hash: 'sha256:98d8816480cf5836f970bb8214e6dc9e67a469dad291047d9523b41b42d1c72e'}
-  - {seq: 7, role: markers, filename: assets/KR6k0158_007.markers.yaml, hash: 'sha256:b9de763466f71cd83cab40e77c3eb229bae02b5082be3ac00943f3dcce5d23e1'}
-  - {seq: 8, role: markers, filename: assets/KR6k0158_008.markers.yaml, hash: 'sha256:c2d48f8592394948811a8ad7a922dec39d453abd9d72e6be2794cd4f14f17d44'}
-  - {seq: 9, role: markers, filename: assets/KR6k0158_009.markers.yaml, hash: 'sha256:6f47e1a98ddcad6bc7fa0f982e441dfe32d1e4d359d46363c3279d1e22ba0e7f'}
-  - {seq: 10, role: markers, filename: assets/KR6k0158_010.markers.yaml, hash: 'sha256:9a3025beb944313f2a787ee7ebe5760a7060066555dcf77ae38478169d6e6d1b'}
-  - {seq: 11, role: markers, filename: assets/KR6k0158_011.markers.yaml, hash: 'sha256:1d28f5c640ec5c6901ebaa3e06e85e9dfbdec877c0a189dd1f158badcc541057'}
-  - {seq: 12, role: markers, filename: assets/KR6k0158_012.markers.yaml, hash: 'sha256:0f12952698158bd2d8c2c944ed9761563fa2177e914406b90423b2ccfc3ad3b7'}
-  - {seq: 13, role: markers, filename: assets/KR6k0158_013.markers.yaml, hash: 'sha256:c2205440fddeac36523775e35182d6dc28f22e0a7423c163631bc5211e3e146e'}
-  - {seq: 14, role: markers, filename: assets/KR6k0158_014.markers.yaml, hash: 'sha256:e34ae9902536f223380b1b414c3ef040fce104ebfd015585b00b652db95a1731'}
-  - {seq: 15, role: markers, filename: assets/KR6k0158_015.markers.yaml, hash: 'sha256:57609ac742e3b50ee6e48c879bd5db83cfd97808371c3af3afcc07b4887db4b9'}
-  - {seq: 16, role: markers, filename: assets/KR6k0158_016.markers.yaml, hash: 'sha256:efcf6da6380c8fe10eeff08a831ddd1c77c1099763347a0458cc5396e3b326ce'}
-  - {seq: 17, role: markers, filename: assets/KR6k0158_017.markers.yaml, hash: 'sha256:689a763df2d9faa8b76ee1675f2d39c638df1538598884a5ec67d9a3c2f1ee27'}
-  - {seq: 18, role: markers, filename: assets/KR6k0158_018.markers.yaml, hash: 'sha256:4cc140f35e3d8a39c917614576ee973f72c2fc413d3ba2569c467c1765cdb4ca'}
-  - {seq: 19, role: markers, filename: assets/KR6k0158_019.markers.yaml, hash: 'sha256:f3800369fab9131da0d11fc0475fb525ff2ceb8eba42e2567e29fc0a67e1dad2'}
-  - {seq: 20, role: markers, filename: assets/KR6k0158_020.markers.yaml, hash: 'sha256:37123bbaa11cd9386322a91b064fcc31570fe82ac60320863824b03ce1c8c7ee'}
-  - {seq: 21, role: markers, filename: assets/KR6k0158_021.markers.yaml, hash: 'sha256:bd77188ccff0ab5dd80a89fe3af8499e51378186a88c4de86213d527529e9e8d'}
-  - {seq: 22, role: markers, filename: assets/KR6k0158_022.markers.yaml, hash: 'sha256:689b23f0eebfca523cb0252bfece8573d8d17448f1e295703b74adb974bf133c'}
-  - {seq: 23, role: markers, filename: assets/KR6k0158_023.markers.yaml, hash: 'sha256:41de06da693d50724d7668b96433aa4487607caaa5ca851414691dae610a79f6'}
+  - {seq: 0, role: markers, filename: assets/KR6k0158_000.markers.yaml, hash: 'sha256:026e79885aa97c1b18d407852a8049dabd41d534576b42f9db683c5b939035a1'}
+  - {seq: 2, role: markers, filename: assets/KR6k0158_002.markers.yaml, hash: 'sha256:b3ef399d276f8c8a30770381ee7c2aa50db34fb1f436dbbb940cb059777f6d58'}
+  - {seq: 3, role: markers, filename: assets/KR6k0158_003.markers.yaml, hash: 'sha256:74ba43f0eff25bb8060fa10ba9d6e6d0ad922c9127d03e0443bb8db5358b1390'}
+  - {seq: 4, role: markers, filename: assets/KR6k0158_004.markers.yaml, hash: 'sha256:87ea88f42aa5c916f453fa48c23926af82e7d1b473e36deb20349bea7d05f1c5'}
+  - {seq: 5, role: markers, filename: assets/KR6k0158_005.markers.yaml, hash: 'sha256:f66ef5ff99b8572dfba3e3b55d51abd5d104b3f26ba60e5644d806d7715c2e61'}
+  - {seq: 6, role: markers, filename: assets/KR6k0158_006.markers.yaml, hash: 'sha256:7b8c9d8868b009104ea19160db6dddb5b01cddc339d8c389205622a56e1afc79'}
+  - {seq: 7, role: markers, filename: assets/KR6k0158_007.markers.yaml, hash: 'sha256:af170f7a33daf141edaff22b9f1fe732d74ea76903e3175c596b93b03048688f'}
+  - {seq: 8, role: markers, filename: assets/KR6k0158_008.markers.yaml, hash: 'sha256:5d991fed85b5e6bbb11bfb864543713e39fe081b7288778a65a1d1a631c57c7b'}
+  - {seq: 9, role: markers, filename: assets/KR6k0158_009.markers.yaml, hash: 'sha256:4c7b92404d864e89863d393a71b9a5d5ac271dd3de9953f43b88140e5df99486'}
+  - {seq: 10, role: markers, filename: assets/KR6k0158_010.markers.yaml, hash: 'sha256:04c5f2dc9d595dd08998879a02ce5ac656e7b47f969fb53e25022c2085689c4c'}
+  - {seq: 11, role: markers, filename: assets/KR6k0158_011.markers.yaml, hash: 'sha256:ddd2277be3dfbbf8e69ac04741765264b77c9fc7148b3414b6960e1569ec8edd'}
+  - {seq: 12, role: markers, filename: assets/KR6k0158_012.markers.yaml, hash: 'sha256:260f88b8725261fffc104902ec4bfd8d68651f83c13f5f2f7bd6b2095d0e8552'}
+  - {seq: 13, role: markers, filename: assets/KR6k0158_013.markers.yaml, hash: 'sha256:465dca1e37f96926339e0e8e7a136977e1d2fda55a930762474ea96c69351204'}
+  - {seq: 14, role: markers, filename: assets/KR6k0158_014.markers.yaml, hash: 'sha256:e085af479eff618ff2453935591fba5b9193ca60239e86602f93b7144e8714e7'}
+  - {seq: 15, role: markers, filename: assets/KR6k0158_015.markers.yaml, hash: 'sha256:0be873f336b63f2214a865327c4737a7350f7ea99c8015ba6366638690c29d3f'}
+  - {seq: 16, role: markers, filename: assets/KR6k0158_016.markers.yaml, hash: 'sha256:a819891037f208764cebcc966af6c2ac497ced2b4066303483678aed6dbbbbad'}
+  - {seq: 17, role: markers, filename: assets/KR6k0158_017.markers.yaml, hash: 'sha256:c2347ff806976351c58d7e1b814efe1e54ed3926d0f5e7a9854b4262eb33d096'}
+  - {seq: 18, role: markers, filename: assets/KR6k0158_018.markers.yaml, hash: 'sha256:667719ce0e0912e5f3f94f16e6a4ae000147ab9e36f7d7fee89e5bd1c3b653bc'}
+  - {seq: 19, role: markers, filename: assets/KR6k0158_019.markers.yaml, hash: 'sha256:49f54305cd90266d2505f2d0ba4fc5454141d05ed31b6c90004f8833bc0749ac'}
+  - {seq: 20, role: markers, filename: assets/KR6k0158_020.markers.yaml, hash: 'sha256:fbb0e971bf0b837566260c5985fe036f1c49b7a0f197b0682624e927ac8cce6c'}
+  - {seq: 21, role: markers, filename: assets/KR6k0158_021.markers.yaml, hash: 'sha256:18f7799ee04f1e68cb04ed35161faf499a0a96ccc41e3870451603866d6811d3'}
+  - {seq: 22, role: markers, filename: assets/KR6k0158_022.markers.yaml, hash: 'sha256:3f25e69be4f7679f303f6fca1fc2629eca5601ebcedb0df0d3773c5b0f70c1c3'}
+  - {seq: 23, role: markers, filename: assets/KR6k0158_023.markers.yaml, hash: 'sha256:e873d338498ada73ae9a0fe008ba2a72ce95fed59d95ab72059c8942d811f50d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -459,4 +459,7 @@ table_of_contents:
   label: 雜法住持篇第十
   type: mulu
   level: 1
-hash: sha256:db1208e577fb86f1b330bcf67f98244412bb5192c333bc37599f3e703c5e0f50
+hash: sha256:104de8c7f4f1f7157b4118ca1a51875554697dbb2a8df06ab4906d547a5c58cb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
